@@ -1,0 +1,18 @@
+.card {
+    background-color: red;
+    height: 360px;
+    width: 360px;
+
+}
+
+.container{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.img{
+    width: 150px;
+}
